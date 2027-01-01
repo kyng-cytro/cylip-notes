@@ -4,7 +4,7 @@
     <div class="mx-auto max-w-7xl">
       <div class="flex flex-col justify-between gap-2 p-4 md:flex-row md:px-6">
         <p class="order-2 p-2 text-sm md:order-1">
-          © 2024 Cytro. All rights reserved.
+          © {{ new Date().getFullYear() }} Cytro. All rights reserved.
         </p>
         <div class="order-1 flex items-center gap-x-2 md:order-2">
           <NuxtLink

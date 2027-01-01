@@ -57,7 +57,9 @@ const footer = {
           The Cylip Note team
         </Text>
         <Hr :style="hr" />
-        <Text :style="footer"> © 2024 Cytro. All rights reserved. </Text>
+        <Text :style="footer">
+          © {{ new Date().getFullYear() }} Cytro. All rights reserved.
+        </Text>
       </Container>
     </Body>
   </Html>
